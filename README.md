@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=120&text=AI-автоматизация%20для%20бизнеса&fontSize=34&fontColor=ffffff&desc=витрина%20проектов%20·%20новый%20каждый%20день&descSize=16&descAlignY=78" alt="AI-автоматизация для бизнеса — витрина проектов" />
 
 [![Telegram](https://img.shields.io/badge/Внедрение-t.me/krd__lider-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/krd_lider)
-![Projects](https://img.shields.io/badge/проектов-1-2ea44f?style=for-the-badge)
+![Projects](https://img.shields.io/badge/проектов-14-2ea44f?style=for-the-badge)
 ![License](https://img.shields.io/badge/демо-MIT-555?style=for-the-badge)
 
 </div>
@@ -18,6 +18,19 @@
 | № | Проект | Что решает | Для кого |
 |---|---|---|---|
 | 01 | [AI Email Triage](01-ai-email-triage) | Почта сама сортируется на заявки, вопросы, счета и рекламу, сводка — в Telegram | офисы, отделы продаж, бухгалтерия |
+| 02 | [Yard Camera Alerts](02-yard-camera-alerts) | Камеры во дворе: человек или машина в зоне ночью — фото и тревога в Telegram | дома, склады, автосервисы, стройки |
+| 03 | [Clinic Booking Bot](03-clinic-booking-bot) | Бот записывает клиентов в свободные окна и напоминает о визите | клиники, стоматологии, салоны |
+| 04 | [Realty Lead Scoring](04-realty-lead-scoring) | Заявки оцениваются по бюджету, срокам и готовности — горячие сразу риелтору | агентства недвижимости |
+| 05 | [Voice to Tasks](05-voice-to-tasks) | Голосовое руководителя превращается в задачи с исполнителями и сроками | собственники, руководители отделов |
+| 06 | [Owner Morning Report](06-owner-morning-report) | Каждое утро — продажи, заявки и отклонения от плана в одном сообщении | собственники малого бизнеса |
+| 07 | [Invoice Parser](07-invoice-parser) | Счета из PDF и фото разбираются в таблицу: поставщик, ИНН, сумма, НДС | бухгалтерия, офис, закупки |
+| 08 | [Missed Call Follow-up](08-missed-call-followup) | Каждый пропущенный звонок получает перезвон или SMS, никто не теряется | отделы продаж, сервисы, клиники |
+| 09 | [Review Monitor](09-review-monitor) | Негативные отзывы на картах — сразу владельцу с черновиком ответа | кафе, салоны, клиники, магазины |
+| 10 | [Classifieds Auto-Reply](10-classifieds-autoreply) | Мгновенные ответы покупателям на объявления, готовые — передаются продавцу | продавцы на площадках объявлений |
+| 11 | [Meeting Notes](11-meeting-notes) | Из расшифровки совещания — решения, задачи и сроки по исполнителям | руководители, проектные команды |
+| 12 | [Price Monitor](12-price-monitor) | Цены конкурентов каждый день: кто подешевел, где вы дороже рынка | интернет-магазины, дистрибьюторы |
+| 13 | [Resume Screening](13-resume-screening) | Резюме сверяются с вакансией — шорт-лист с причинами за минуты | HR, собственники, кадровые агентства |
+| 14 | [Knowledge Base Bot](14-knowledge-base-bot) | Ответы сотрудникам и клиентам по регламентам компании со ссылкой на источник | компании с регламентами, онбординг |
 
 ## Как устроен каждый проект
 
