@@ -12,11 +12,10 @@
 🔴 Пена монтажная, 750 мл (PN-750): нет в наличии; продаётся ~7 шт в день — теряете ~3 102 ₽ выручки в день → заказать 72 шт
 🔴 Цемент М500, 50 кг (CEM-500): хватит на 2 дн., а поставка — 3 дн. → заказать 120 меш.
 🔴 Краска интерьерная белая, 10 л (KR-10): хватит на 7 дн., а поставка — 11 дн. («Пример Колор» отгрузит не раньше 18.12) → заказать 14 шт
-🟡 Шпаклёвка финишная, 20 кг (SHP-20): хватит на 5 дн., поставка — 3 дн. — пора заказывать; ↗ спрос растёт: 5.4 в день за неделю против 3.5 за 4 недели → заказать 35 меш.
 ⚪ Валик малярный, 250 мм (VAL-250): нет продаж 35+ дн., на складе 60 шт — заморожено 10 800 ₽
 🧾 «Пример Колор»: 1 поз. на 33 600 ₽; до минимального заказа 40 000 ₽ не хватает 6 400 ₽ — можно добрать: Грунтовка глубокого проникновения, 10 л 10 шт (хватит на 15 дн.)
 ```
-<sub>Реальный вывод полной версии на тестовых данных.</sub>
+<sub>Реальный вывод системы на тестовых данных.</sub>
 
 ## Как это устроено
 
@@ -28,12 +27,7 @@ flowchart LR
     D --> E[Закупщику в Telegram]
 ```
 
-## Что в этом репозитории
-
-Мини-шаблон для n8n из 3 нод — каркас процесса: остаток товара из учётной системы → карточка → сообщение закупщику в Telegram.
-Вся логика — в полной версии. Импорт: n8n → Workflows → Import from File → `workflow.json`.
-
-## Полная версия
+## Что умеет система
 
 - Ежедневная проверка всех позиций: что уже закончилось, что закончится до прихода поставки, что пора заказывать
 - Готовые заказы поставщикам с учётом кратности упаковки и минимальной суммы заказа
@@ -50,6 +44,7 @@ flowchart LR
 ---
 
 ### 🇬🇧 In short
-Checks stock levels against sales every morning: what will run out before the next delivery, what and how much to order from each supplier, and how much money is frozen in slow-moving stock. This repo contains only a minimal n8n template; the full version and setup are available on request: [t.me/krd_lider](https://t.me/krd_lider)
+Checks stock levels against sales every morning: what will run out before the next delivery, what and how much to order from each supplier, and how much money is frozen in slow-moving stock. Setup and implementation for your business: [t.me/krd_lider](https://t.me/krd_lider)
 
 **Автор:** Артём Сатанов — AI-автоматизация бизнеса · [t.me/krd_lider](https://t.me/krd_lider)
+<sub>© 2026 Артём Сатанов. Все права защищены. Код и настройки системы не публикуются.</sub>
