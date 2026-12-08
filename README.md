@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=120&text=AI-автоматизация%20для%20бизнеса&fontSize=34&fontColor=ffffff&desc=витрина%20проектов%20·%20новый%20каждый%20день&descSize=16&descAlignY=78" alt="AI-автоматизация для бизнеса — витрина проектов" />
 
 [![Telegram](https://img.shields.io/badge/Внедрение-t.me/krd__lider-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/krd_lider)
-![Projects](https://img.shields.io/badge/проектов-17-2ea44f?style=for-the-badge)
+![Projects](https://img.shields.io/badge/проектов-18-2ea44f?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/©-все%20права%20защищены-555?style=for-the-badge)
 
 </div>
@@ -34,6 +34,7 @@
 | 15 | [Sales Call QA](15-sales-call-qa) | Каждый звонок менеджера проверяется по скрипту продаж: балл, ошибки и совет | отделы продаж, колл-центры, РОПы |
 | 16 | [Stock Alerts](16-stock-alerts) | Товар, который скоро закончится, виден заранее: что и сколько заказать у каждого поставщика | склады, магазины, оптовики |
 | 17 | [Contract Checker](17-contract-checker) | Договор проверяется до подписи: опасные пункты с цитатой и готовой правкой, сравнение редакций | собственники, отделы продаж и закупок, небольшие юрфирмы |
+| 18 | [Content Repurposer](18-content-repurposer) | Одна статья превращается в готовые посты для Telegram, ВКонтакте, TenChat, Instagram и Reels: у каждой площадки свой формат, цифры и цитаты — только из статьи | эксперты, агентства, маркетологи, малый бизнес с блогом |
 
 ## Как устроен каждый проект
 
