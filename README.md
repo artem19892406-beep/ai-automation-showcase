@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:203a43,100:2c5364&height=120&text=AI-автоматизация%20для%20бизнеса&fontSize=34&fontColor=ffffff&desc=витрина%20проектов%20·%20новый%20каждый%20день&descSize=16&descAlignY=78" alt="AI-автоматизация для бизнеса — витрина проектов" />
 
 [![Telegram](https://img.shields.io/badge/Внедрение-t.me/krd__lider-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/krd_lider)
-![Projects](https://img.shields.io/badge/проектов-20-2ea44f?style=for-the-badge)
+![Projects](https://img.shields.io/badge/проектов-21-2ea44f?style=for-the-badge)
 ![Rights](https://img.shields.io/badge/©-все%20права%20защищены-555?style=for-the-badge)
 
 </div>
@@ -37,6 +37,7 @@
 | 18 | [Content Repurposer](18-content-repurposer) | Одна статья превращается в готовые посты для Telegram, ВКонтакте, TenChat, Instagram и Reels: у каждой площадки свой формат, цифры и цитаты — только из статьи | эксперты, агентства, маркетологи, малый бизнес с блогом |
 | 19 | [Debt Reminder](19-debt-reminder) | Долги из таблицы превращаются в вежливые напоминания по графику: заплатившим и назвавшим дату не пишем, сложные случаи — менеджеру | оптовики, подрядчики, агентства, сервисные компании, бухгалтерия |
 | 20 | [Tender Finder](20-tender-finder) | Новые тендеры по вашему профилю: подходящие — с причиной, ценой, сроком и требованиями, остальные отсеяны с понятной причиной | поставщики и подрядчики по 44-ФЗ, 223-ФЗ и коммерческим тендерам, B2B-компании |
+| 21 | [Shift Planner](21-shift-planner) | График смен на неделю собирается сам: лимиты часов и отдых учтены, незакрытые смены видны заранее | розница, общепит, салоны, колл-центры, склады и сервисные компании |
 
 ## Как устроен каждый проект
 
